@@ -1,4 +1,3 @@
-# DAC Folder
 
 ## File Structure
 
