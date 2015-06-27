@@ -15,18 +15,8 @@ The Arma coding is riddled with bad & buggy code but we will try to make update 
 If you see a error please make a post in the **issue tracker** and we will get right on it
 
 
+
 # Framework
-
-## File Structure
-
-* [Core](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Core-Folder)
-* [DAC](https://github.com/GOLCLAN/GOL-Template.VR/wiki/DAC---Folder)
-* [Gear](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Gear-Folder)
-* [Mission](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Mission-Folder)
-* Description.ext (Nothing to do here)
-* [Settings.hpp](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Settings.hpp)
-
-
 
 
 ## Features
@@ -39,6 +29,18 @@ If you see a error please make a post in the **issue tracker** and we will get r
 * **Zeus-Sync** - Automaticly syncing all Players, Units and most objects to all available Zeus modules
 * **Advanced AI spawning scripts** - Handcrafted & simple spawning scripts
 * **Large Libraries** - Large Library of Functions
+
+
+
+## File Structure
+
+* [Core](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Core-Folder)
+* [DAC](https://github.com/GOLCLAN/GOL-Template.VR/wiki/DAC---Folder)
+* [Gear](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Gear-Folder)
+* [Mission](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Mission-Folder)
+* Description.ext (Nothing to do here)
+* [Settings.hpp](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Settings.hpp)
+
 
 
 
