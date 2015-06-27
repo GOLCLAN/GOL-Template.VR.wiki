@@ -18,7 +18,6 @@ If you see a error please make a post in the **issue tracker** and we will get r
 
 # Framework
 
-
 ## Features
 
 * **Headless Client** - This includes DAC and GOL Spawn Scripts
@@ -31,7 +30,6 @@ If you see a error please make a post in the **issue tracker** and we will get r
 * **Large Libraries** - Large Library of Functions
 
 
-
 ## File Structure
 
 * [Core](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Core-Folder)
@@ -40,14 +38,3 @@ If you see a error please make a post in the **issue tracker** and we will get r
 * [Mission](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Mission-Folder)
 * Description.ext (Nothing to do here)
 * [Settings.hpp](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Settings.hpp)
-
-
-
-
-
-
-
-
-
-
-
