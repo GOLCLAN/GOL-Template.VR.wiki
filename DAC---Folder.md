@@ -9,8 +9,10 @@
 * **DAC_Config_Events.sqf** - Eventhandlers
 * **DAC_Config_Marker.sqf** - Used for debugging in editor
 * **DAC_Config_Objects.sqf** - Spawn in objects(building, trees, rocks, etc) in random position
-* **DAC_Config_Units.sqf** - (PreDefined) Configuration of DAC units, Find out what case number each faction is
+* **DAC_Config_Units.sqf** - Configuration of DAC units, Find out what case number each faction is
 * **DAC_Config_Waypoints.sqf** - Should be left alone
 * **DAC_Config_Weapons.sqf** - Not used by GOL
 
-If your not satisfied with the description or want to change something, look inside the DAC Manual
+If your not satisfied with the description or want to change something, look inside the DAC Manual.
+
+NOTE: Most of these settings should not be needed to change and Behavior, Creator & Units.sqf are all PreDefined. Take a look inside these once to find out the correct values, Remember that these values might change at any time so recommended to take a look before you start editing.
