@@ -21,8 +21,8 @@ If you see a error please make a post in the **issue tracker** and we will get r
 
 * [Core](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Core-Folder)
 * [DAC](https://github.com/GOLCLAN/GOL-Template.VR/wiki/DAC---Folder)
-* Gear
-* Mission
+* [Gear](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Gear-Folder)
+* [Mission](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Mission-Folder)
 * Description.ext (Nothing to do here)
 * Settings.hpp
 
