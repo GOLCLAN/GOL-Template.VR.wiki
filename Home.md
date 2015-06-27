@@ -24,7 +24,7 @@ If you see a error please make a post in the **issue tracker** and we will get r
 * [Gear](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Gear-Folder)
 * [Mission](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Mission-Folder)
 * Description.ext (Nothing to do here)
-* Settings.hpp
+* [Settings.hpp](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Settings.hpp)
 
 
 
