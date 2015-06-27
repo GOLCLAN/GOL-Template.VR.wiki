@@ -19,7 +19,7 @@ If you see a error please make a post in the **issue tracker** and we will get r
 
 ## File Structure
 
-* Core
+* [Core](https://github.com/GOLCLAN/GOL-Template.VR/wiki/Core)
 * DAC
 * Gear
 * Mission
